@@ -1,0 +1,57 @@
+
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.top-band {
+    background-color: #164e83;
+    color: white;
+    padding: 20px;
+}
+
+.navbar .nav-link.active {
+    color: white;
+    border-bottom: 3px solid #ffc107;
+}
+
+.listing-card {
+    margin-bottom: 20px;
+}
+
+.listing-card img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: clamp(220px, 40vw, 400px);
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+#contact {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+footer {
+    background-color: #164e83;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+footer p {
+    margin: 0;
+}
