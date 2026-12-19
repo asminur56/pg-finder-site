@@ -15,7 +15,7 @@
 <body>
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container">
 
             <a class="navbar-brand" href="index.html">
@@ -53,22 +53,25 @@
 
                 </ul>
             </div>
-
         </div>
     </nav>
 
     <!-- Header -->
     <header class="top-band text-center">
         <div class="container">
-            <h1>Available PG Listings</h1>
-            <p>Explore comfortable PG accommodation in different cities.</p>
+            <h1 class="display-5 fw-bold">Available PG Listings</h1>
+            <p class="lead">
+                Explore comfortable PG accommodation in different cities.
+            </p>
         </div>
     </header>
 
-    <!-- Six PG Cards -->
-    <main class="container mt-4">
+    <!-- Listings -->
+    <main class="container py-4">
 
-        <h2 class="mb-4">Find Your PG</h2>
+        <h2 class="text-center fw-bold mb-4">
+            Find Your Perfect PG
+        </h2>
 
         <div class="row">
 
@@ -79,9 +82,11 @@
                         alt="Green Valley PG room">
 
                     <div class="card-body">
-                        <h5 class="card-title">Green Valley PG</h5>
+                        <h5 class="card-title fw-bold">Green Valley PG</h5>
                         <p class="card-text">City: Ahmedabad</p>
-                        <p class="card-text">Rent: ₹5,000</p>
+                        <p class="card-text text-success fw-bold">
+                            Rent: ₹5,000
+                        </p>
                         <a href="index.html#contact"
                             class="btn btn-primary">View</a>
                     </div>
@@ -95,9 +100,11 @@
                         alt="Sunrise Boys PG room">
 
                     <div class="card-body">
-                        <h5 class="card-title">Sunrise Boys PG</h5>
+                        <h5 class="card-title fw-bold">Sunrise Boys PG</h5>
                         <p class="card-text">City: Rajkot</p>
-                        <p class="card-text">Rent: ₹6,000</p>
+                        <p class="card-text text-success fw-bold">
+                            Rent: ₹6,000
+                        </p>
                         <a href="index.html#contact"
                             class="btn btn-primary">View</a>
                     </div>
@@ -111,9 +118,11 @@
                         alt="Comfort Girls PG room">
 
                     <div class="card-body">
-                        <h5 class="card-title">Comfort Girls PG</h5>
+                        <h5 class="card-title fw-bold">Comfort Girls PG</h5>
                         <p class="card-text">City: Surat</p>
-                        <p class="card-text">Rent: ₹7,500</p>
+                        <p class="card-text text-success fw-bold">
+                            Rent: ₹7,500
+                        </p>
                         <a href="index.html#contact"
                             class="btn btn-primary">View</a>
                     </div>
@@ -127,9 +136,11 @@
                         alt="Royal Stay PG room">
 
                     <div class="card-body">
-                        <h5 class="card-title">Royal Stay PG</h5>
+                        <h5 class="card-title fw-bold">Royal Stay PG</h5>
                         <p class="card-text">City: Vadodara</p>
-                        <p class="card-text">Rent: ₹8,000</p>
+                        <p class="card-text text-success fw-bold">
+                            Rent: ₹8,000
+                        </p>
                         <a href="index.html#contact"
                             class="btn btn-primary">View</a>
                     </div>
@@ -143,9 +154,11 @@
                         alt="Happy Home PG room">
 
                     <div class="card-body">
-                        <h5 class="card-title">Happy Home PG</h5>
+                        <h5 class="card-title fw-bold">Happy Home PG</h5>
                         <p class="card-text">City: Ahmedabad</p>
-                        <p class="card-text">Rent: ₹9,500</p>
+                        <p class="card-text text-success fw-bold">
+                            Rent: ₹9,500
+                        </p>
                         <a href="index.html#contact"
                             class="btn btn-primary">View</a>
                     </div>
@@ -159,9 +172,11 @@
                         alt="City Comfort PG room">
 
                     <div class="card-body">
-                        <h5 class="card-title">City Comfort PG</h5>
+                        <h5 class="card-title fw-bold">City Comfort PG</h5>
                         <p class="card-text">City: Rajkot</p>
-                        <p class="card-text">Rent: ₹11,000</p>
+                        <p class="card-text text-success fw-bold">
+                            Rent: ₹11,000
+                        </p>
                         <a href="index.html#contact"
                             class="btn btn-primary">View</a>
                     </div>
@@ -169,17 +184,41 @@
             </div>
 
         </div>
-
     </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 StayEasy PG Finder. All rights reserved.</p>
+
+            <div class="row text-center text-md-start">
+
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>About</h5>
+                    <p>Find comfortable PG accommodation.</p>
+                    <p>Affordable rooms for everyone.</p>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>Areas</h5>
+                    <p>Ahmedabad and Rajkot.</p>
+                    <p>Surat and Vadodara.</p>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>Contact</h5>
+                    <p>Email: info@stayeasy.com</p>
+                    <p>Phone: 9876543210</p>
+                </div>
+
+            </div>
+
+            <p class="text-center mb-0">
+                &copy; 2026 StayEasy PG Finder. All rights reserved.
+            </p>
+
         </div>
     </footer>
 
-    <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
